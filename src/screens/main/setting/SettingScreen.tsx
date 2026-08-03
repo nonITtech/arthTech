@@ -4,7 +4,7 @@ import React from 'react'
 const SettingScreen = () => {
   return (
     <View>
-      <Text>SettingScreen</Text>
+      <Text>This is setting screen to show features</Text>
     </View>
   )
 }
