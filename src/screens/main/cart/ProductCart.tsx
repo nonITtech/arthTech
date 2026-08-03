@@ -5,6 +5,8 @@ const ProductCart = () => {
   return (
     <View>
       <Text>ProductCart</Text>
+
+      <Text>Checking to command is ok or not??</Text>
     </View>
   )
 }
