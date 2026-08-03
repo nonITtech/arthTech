@@ -10,6 +10,7 @@ const HomeScreen = () => {
     <View>
       <Text>count:</Text>
       <Button onPress={() => dispatch(increment())} title="Increment" />
+           <Text>git cherry-pick command uses!</Text>
     </View>
   );
 };
